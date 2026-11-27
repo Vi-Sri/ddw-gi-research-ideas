@@ -1,5 +1,7 @@
 # Methodology: 2016-2023 NIS update: ERCP vs EUS-guided vs percutaneous biliary drainage
 
+![Methodology diagram](../../docs/figures/methods/idea18_method.png)
+
 ## Design
 Serial cross-sectional study. Procedures by route, indication (malignant vs benign), hospital type; outcomes: mortality, length of stay, cost, complications.
 

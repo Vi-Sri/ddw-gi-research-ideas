@@ -1,5 +1,7 @@
 # Methodology: ED opioids for disorders of gut-brain interaction pain flares
 
+![Methodology diagram](../../docs/figures/methods/idea07_method.png)
+
 ## Design
 Retrospective cohort of opioid-naive adults with an ED visit for a DGBI pain flare. Exposure: opioid given or prescribed at the visit. Outcomes: persistent use (fills at 90-180 days), 30-day ED return.
 

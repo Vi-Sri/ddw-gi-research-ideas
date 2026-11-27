@@ -1,5 +1,7 @@
 # Methodology: Rifaximin access before a first HE episode: Medicaid coverage around elective TIPS
 
+![Methodology diagram](../../docs/figures/methods/idea22_method.png)
+
 ## Design
 Policy review of rifaximin criteria across states (requires prior HE episode or not), optionally linked to claims for patients with elective TIPS.
 

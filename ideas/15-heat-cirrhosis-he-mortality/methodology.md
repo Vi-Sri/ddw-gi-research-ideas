@@ -1,5 +1,7 @@
 # Methodology: Extreme-heat months and deaths from cirrhosis and HE
 
+![Methodology diagram](../../docs/figures/methods/idea15_method.png)
+
 ## Design
 Time-series or case-crossover design on county or state by month. Exposure: heat anomaly or extreme-heat days. Outcome: deaths with cirrhosis or HE as underlying or contributing cause (code list **verify**).
 

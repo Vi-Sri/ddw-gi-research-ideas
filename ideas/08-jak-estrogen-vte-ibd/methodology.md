@@ -1,5 +1,7 @@
 # Methodology: JAK inhibitor plus estrogen in women with IBD: VTE risk
 
+![Methodology diagram](../../docs/figures/methods/idea08_method.png)
+
 ## Design
 Cohort of women with IBD starting a JAK inhibitor, split by concurrent estrogen exposure vs none. Outcome: VTE.
 

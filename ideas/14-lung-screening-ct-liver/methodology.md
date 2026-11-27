@@ -1,5 +1,7 @@
 # Methodology: Lung screening CT as liver screening
 
+![Methodology diagram](../../docs/figures/methods/idea14_method.png)
+
 ## Design
 Retrospective cohort of NLST participants with chest CT covering the upper liver and spleen. Features: liver attenuation (fat), spleen volume, liver surface nodularity. Outcome: liver-related death.
 

@@ -1,5 +1,7 @@
 # Methodology: Rifaximin started at the first hepatic encephalopathy episode
 
+![Methodology diagram](../../docs/figures/methods/idea10_method.png)
+
 ## Design
 Cohort of patients with first HE hospitalization on lactulose; exposure = rifaximin started within 30 days of the index discharge vs not.
 

@@ -29,8 +29,10 @@ code/cms_partb/       CMS Part B filter for IV iron (idea 19)
 code/evaluation/      evaluation code: extraction metrics and design simulations (synthetic)
 code/stats/           DLNM template (idea 15), clone-censor-weight outline (ideas 4, 10)
 papers/               reports on the closest published papers (abstract-level)
-code/diagrams/        make_diagrams.py; figures land in docs/figures/
-docs/data-access/     how to get each dataset
+code/diagrams/        make_diagrams.py, make_eval_figures.py, make_method_diagrams.py
+code/data_access/     download_public.sh for the public datasets (FAERS, CMS Part B, nClimDiv)
+docs/data-access/     how to get each dataset: download links, steps, fallbacks
+docs/figures/methods/ one methodology diagram per idea, design overview, access routes
 docs/evaluation.md    evaluation code, novelty diagrams and plots (docs/figures/eval/)
 docs/figures/         diagrams: ASGE flow, cohort flow, clone-censor-weight, ITS layout, novelty chart
 docs/dataset-properties.md  checklist of what each idea needs from data

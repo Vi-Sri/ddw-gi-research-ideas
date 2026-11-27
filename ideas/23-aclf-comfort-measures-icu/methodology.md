@@ -1,5 +1,7 @@
 # Methodology: ACLF at 72 h in ICU: transition to comfort measures before death
 
+![Methodology diagram](../../docs/figures/methods/idea23_method.png)
+
 ## Design
 Cohort: ICU patients alive at 72 h on ventilation, vasopressors or dialysis, no earlier comfort-measures-only entry, regardless of transplant eligibility. Primary result among ICU deaths: percent with a documented comfort-measures-only transition, median hours from that entry to death, percent first documented in the final 24 h. DNR/DNI is a separate status.
 

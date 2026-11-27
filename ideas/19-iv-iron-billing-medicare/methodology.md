@@ -1,5 +1,7 @@
 # Methodology: Did GI clinicians switch IV iron after the FCM vs FDI hypophosphatemia trial?
 
+![Methodology diagram](../../docs/figures/methods/idea19_method.png)
+
 ## Design
 Interrupted time series of the share of IV iron billed by GI clinicians by formulation, standardized per gram of iron, before and after the trial publication. Context: Sept 2026 FDA boxed warning.
 

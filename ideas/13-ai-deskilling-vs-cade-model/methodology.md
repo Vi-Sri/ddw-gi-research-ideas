@@ -1,5 +1,7 @@
 # Methodology: AI deskilling vs computer-aided polyp detection: US model of interval cancers, deaths and surveillance
 
+![Methodology diagram](../../docs/figures/methods/idea13_method.png)
+
 ## Design
 Microsimulation or Markov model of a US screening cohort under scenarios: no CADe, CADe with no deskilling, CADe with deskilling at varying severity.
 

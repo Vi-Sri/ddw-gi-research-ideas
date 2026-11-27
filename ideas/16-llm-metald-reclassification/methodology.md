@@ -1,5 +1,7 @@
 # Methodology: How much MASLD is really MetALD: LLM reading alcohol use in notes
 
+![Methodology diagram](../../docs/figures/methods/idea16_method.png)
+
 ## Design
 Cohort of patients with steatotic liver disease. LLM extracts drinks per week or grams per week; reclassify to MASLD vs MetALD using the 2023 consensus thresholds (verify current gram cutoffs). Compare outcomes.
 

@@ -1,5 +1,7 @@
 # Methodology: Hemoglobin thresholds 7, 8 and 9 in upper GI bleeding with coronary disease
 
+![Methodology diagram](../../docs/figures/methods/idea04_method.png)
+
 ## Design
 Target-trial emulation: eligible adults with UGIB and CAD; strategies = transfuse when Hb <7, <8, <9. Outcomes: MI, rebleeding, 30-day death.
 

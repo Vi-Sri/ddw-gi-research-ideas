@@ -1,5 +1,7 @@
 # Methodology: Avoidable ERCPs via LLM application of ASGE 2019 criteria (starred idea)
 
+![Methodology diagram](../../docs/figures/methods/idea17_method.png)
+
 ## Design
 Cohort of patients who had ERCP for suspected choledocholithiasis. Pre-procedure data extracted by LLM and rules: imaging findings, bilirubin, ALP/ALT/AST, age, cholangitis. Classify as high, intermediate or low risk using ASGE 2019. Avoidable = low-risk patients who went straight to ERCP with no stone found. Outcome: post-ERCP pancreatitis.
 

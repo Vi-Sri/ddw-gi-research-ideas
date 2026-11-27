@@ -1,5 +1,7 @@
 # Methodology: Terlipressin for HRS in US hospitals after FDA approval (approved but absent?)
 
+![Methodology diagram](../../docs/figures/methods/idea20_method.png)
+
 ## Design
 Hospital-level cross-section and trend of HRS-AKI admissions treated with terlipressin vs midodrine/octreotide or norepinephrine, by hospital type and transplant status.
 

@@ -1,5 +1,7 @@
 # Methodology: New-onset IBD after bimekizumab or IL-13 biologics vs IL-17A or IL-23 comparators
 
+![Methodology diagram](../../docs/figures/methods/idea02_method.png)
+
 ## Design
 Pharmacovigilance disproportionality study. Cases: MedDRA PTs for Crohn's disease, ulcerative colitis, colitis, IBD. Compare target drugs against IL-17A and IL-23 inhibitors, restricted to dermatologic indications.
 

@@ -1,5 +1,7 @@
 # Methodology: Oral bisphosphonate vs IV zoledronate in cirrhosis with varices
 
+![Methodology diagram](../../docs/figures/methods/idea09_method.png)
+
 ## Design
 Active-comparator new-user cohort of patients with cirrhosis and varices starting oral bisphosphonate or IV zoledronate.
 

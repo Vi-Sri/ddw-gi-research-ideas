@@ -1,5 +1,7 @@
 # Methodology: Urine output and pulmonary congestion 24 h after albumin in cirrhosis AKI
 
+![Methodology diagram](../../docs/figures/methods/idea12_method.png)
+
 ## Design
 Cohort of cirrhosis patients with AKI given albumin; predictors at 24 h; outcomes: AKI recovery, respiratory deterioration.
 

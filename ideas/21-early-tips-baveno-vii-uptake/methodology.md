@@ -1,5 +1,7 @@
 # Methodology: Early TIPS for high-risk variceal bleeding: underuse in the Baveno VII era
 
+![Methodology diagram](../../docs/figures/methods/idea21_method.png)
+
 ## Design
 Serial cross-sectional study of admissions with variceal bleeding in cirrhosis. High-risk proxy: Child-Pugh C 10-13 or B with active bleeding (limited in NIS). Exposure: TIPS within 72 h or index admission.
 

@@ -1,5 +1,7 @@
 # Methodology: Lactulose-driven hypernatremia and in-hospital mortality in hepatic encephalopathy
 
+![Methodology diagram](../../docs/figures/methods/idea01_method.png)
+
 ## Design
 Retrospective cohort of adults admitted with cirrhosis and HE who received lactulose. Exposure: sodium >=145 (and >=150) after lactulose start, treated as time-varying. Outcome: in-hospital death.
 

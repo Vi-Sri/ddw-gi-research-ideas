@@ -1,5 +1,7 @@
 # Methodology: 2026 ACLF grade vs EASL-CLIF at liver transplant listing
 
+![Methodology diagram](../../docs/figures/methods/idea05_method.png)
+
 ## Design
 Retrospective cohort of listed adults with cirrhosis. Classify ACLF by the 2026 global definition and by EASL-CLIF. Outcomes: waitlist death, post-transplant survival.
 

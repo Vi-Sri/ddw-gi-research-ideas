@@ -1,5 +1,7 @@
 # Methodology: Cefepime vs piperacillin-tazobactam in hospitalized cirrhosis
 
+![Methodology diagram](../../docs/figures/methods/idea11_method.png)
+
 ## Design
 Active-comparator cohort of patients with cirrhosis receiving empiric cefepime or pip-tazo; outcomes within 7 and 14 days: new HE, AKI (KDIGO), death.
 

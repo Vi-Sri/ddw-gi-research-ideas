@@ -1,5 +1,7 @@
 # Methodology: Low-dose amitriptyline in adults 65+ with IBS: falls, fractures, arrhythmia, delirium
 
+![Methodology diagram](../../docs/figures/methods/idea03_method.png)
+
 ## Design
 New-user, active-comparator cohort among IBS patients 65+ (amitriptyline vs another IBS-directed agent such as dicyclomine or SSRI, chosen after checking sample sizes). Outcomes within 90 and 180 days.
 
