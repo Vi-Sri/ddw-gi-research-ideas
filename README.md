@@ -26,10 +26,12 @@ code/faers/           FAERS dedup and disproportionality (idea 2)
 code/mimic_sql/       MIMIC-IV query drafts (ideas 1, 23); not run, item IDs to verify
 code/llm_extraction/  ASGE 2019 rules and LLM prompt templates (ideas 16, 17)
 code/cms_partb/       CMS Part B filter for IV iron (idea 19)
+code/evaluation/      evaluation code: extraction metrics and design simulations (synthetic)
 code/stats/           DLNM template (idea 15), clone-censor-weight outline (ideas 4, 10)
 papers/               reports on the closest published papers (abstract-level)
 code/diagrams/        make_diagrams.py; figures land in docs/figures/
 docs/data-access/     how to get each dataset
+docs/evaluation.md    evaluation code, novelty diagrams and plots (docs/figures/eval/)
 docs/figures/         diagrams: ASGE flow, cohort flow, clone-censor-weight, ITS layout, novelty chart
 docs/dataset-properties.md  checklist of what each idea needs from data
 tests/                tests for the rule and statistic code
