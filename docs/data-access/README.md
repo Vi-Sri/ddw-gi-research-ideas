@@ -70,3 +70,7 @@ Typical waits are estimates, not promises.
 - Write the exact variables needed (see `docs/dataset-properties.md`) so the request is narrow.
 - Check whether the licence allows LLM use (ideas 16, 17).
 - Check the small-cell suppression rule of the source.
+
+## Drive copies of the public datasets (ideas 2, 15, 19)
+Owner's Google Drive folder with a README: https://drive.google.com/drive/folders/1STo3UrfEqVGrnMyXz4XYpgnmDZYTmEe8
+FAERS is split into 24 MB parts, NOAA is gzipped, CMS is an IV iron extract only (Drive upload cap is 25 MB per file).
