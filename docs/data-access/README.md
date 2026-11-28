@@ -74,3 +74,5 @@ Typical waits are estimates, not promises.
 ## Drive copies of the public datasets (ideas 2, 15, 19)
 Owner's Google Drive folder with a README: https://drive.google.com/drive/folders/1STo3UrfEqVGrnMyXz4XYpgnmDZYTmEe8
 FAERS is split into 24 MB parts, NOAA is gzipped, CMS is an IV iron extract only (Drive upload cap is 25 MB per file).
+
+AI-evaluation datasets (Nov 27 list): see [ai-evaluation-datasets-drive.md](ai-evaluation-datasets-drive.md)
