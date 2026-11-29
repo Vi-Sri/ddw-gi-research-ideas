@@ -41,5 +41,9 @@ pdf/                  PDF copies of the documents
 ```
 Code status: the FAERS script and ASGE rules have passing synthetic tests. SQL and R files are drafts that have not been run against real data.
 
+
+## AI-in-GI studies (second list)
+[`ai-ideas/`](ai-ideas/) holds analysis code, results, figures and draft abstracts for the 11 AI-in-GI ideas (27 Nov 2026 list), including the NY DFS external-appeals analysis (ai-04) with real results.
+
 ## Open source
 MIT license. Do not commit patient-level data. See CONTRIBUTING.md. Topic list courtesy of Harika; ratings are a screen, not a systematic review.

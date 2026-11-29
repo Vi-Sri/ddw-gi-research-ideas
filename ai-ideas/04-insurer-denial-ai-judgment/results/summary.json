@@ -1,0 +1,37 @@
+{
+  "n_total": 6812,
+  "n_overturned_full": 2453,
+  "n_overturned_any": 2517,
+  "pct_overturn_any": 36.9,
+  "pct_overturn_any_ci95": [
+    35.8,
+    38.1
+  ],
+  "pct_overturn_full": 36.0,
+  "trend_z": 6.52,
+  "trend_p": 7.013545300083024e-11,
+  "year_first": {
+    "year": 2019,
+    "pct": 23.6,
+    "n": 428
+  },
+  "year_last": {
+    "year": 2026,
+    "pct": 44.8,
+    "n": 969
+  },
+  "drug_appeals": {
+    "n": 1336,
+    "pct_overturn_any": 65.1,
+    "ci95": [
+      62.5,
+      67.6
+    ],
+    "p_vs_other": 8.357724812931606e-125
+  },
+  "medicaid_pct": 33.3,
+  "commercial_pct": 41.3,
+  "p_medicaid_vs_commercial": 5.0955907761096637e-11,
+  "n_plans": 52,
+  "span": "2019-2026"
+}
