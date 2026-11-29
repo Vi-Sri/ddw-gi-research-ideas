@@ -1,0 +1,26 @@
+{
+  "extra_10y_median": 1128693.8983879099,
+  "extra_10y_iqr": [
+    812594.0351980337,
+    1517858.1794437524
+  ],
+  "extra_10y_90ci": [
+    489047.78004671144,
+    2325814.9941802677
+  ],
+  "extra_annual_median": 112869.389838791,
+  "extra_annual_pct_of_volume": 0.7524625989252733,
+  "rel_increase_short_interval_median": 0.8523672927769523,
+  "adr_check": {
+    "standard": {
+      "adr": 0.33036,
+      "annual_per_exam": 0.11409252941176477,
+      "pct_short_interval": 0.047535
+    },
+    "cade": {
+      "adr": 0.4128,
+      "annual_per_exam": 0.12206071078431374,
+      "pct_short_interval": 0.09171
+    }
+  }
+}
