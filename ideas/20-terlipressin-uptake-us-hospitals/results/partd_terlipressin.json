@@ -1,0 +1,11 @@
+{
+  "dataset": "Medicare Part D Prescribers by Provider and Drug",
+  "queries": [
+    {"year_file": "2024", "dataset_uuid": "9552739e-3d05-4c1b-8eff-ecabf391e2e5", "filter": "Gnrc_Name = TERLIPRESSIN", "rows": 0},
+    {"year_file": "2024", "filter": "Gnrc_Name = TERLIPRESSIN ACETATE", "rows": 0},
+    {"year_file": "2024", "filter": "Brnd_Name = TERLIVAZ", "rows": 0},
+    {"year_file": "2023", "dataset_uuid": "e54db557-cd82-4e91-a0fe-61aad5865d69", "filter": "Gnrc_Name = TERLIPRESSIN", "rows": 0}
+  ],
+  "comparator_rifaximin_2024": {"prescriber_rows": 10439, "total_claims": 280807, "total_cost_usd": 774400000, "gi_prescriber_claims": 94178, "gi_prescriber_cost_usd": 295300000},
+  "note": "Part D suppresses drug-prescriber cells with <=10 beneficiaries, but terlipressin returns zero rows at the file level in both years."
+}
