@@ -1,0 +1,57 @@
+{
+ "n_cases": 2498773,
+ "n_fall_fracture": 41948,
+ "n_ibs_indi": 1298,
+ "all_ages": {
+  "amitriptyline": {
+   "ror": 3.13,
+   "lo": 2.7,
+   "hi": 3.63,
+   "a": 184,
+   "n_exposed": 3639,
+   "n_exposed_event": 184
+  },
+  "nortriptyline": {
+   "ror": 0.43,
+   "lo": 0.23,
+   "hi": 0.8,
+   "a": 10,
+   "n_exposed": 1368,
+   "n_exposed_event": 10
+  },
+  "duloxetine": {
+   "ror": 2.36,
+   "lo": 2.04,
+   "hi": 2.73,
+   "a": 189,
+   "n_exposed": 4888,
+   "n_exposed_event": 189
+  }
+ },
+ "age_65plus": {
+  "amitriptyline": {
+   "ror": 5.44,
+   "lo": 4.35,
+   "hi": 6.8,
+   "a": 91,
+   "n_exposed": 631,
+   "n_exposed_event": 91
+  },
+  "nortriptyline": {
+   "ror": 0.98,
+   "lo": 0.31,
+   "hi": 3.1,
+   "a": 3,
+   "n_exposed": 101,
+   "n_exposed_event": 3
+  },
+  "duloxetine": {
+   "ror": 2.13,
+   "lo": 1.65,
+   "hi": 2.75,
+   "a": 63,
+   "n_exposed": 1016,
+   "n_exposed_event": 63
+  }
+ }
+}
