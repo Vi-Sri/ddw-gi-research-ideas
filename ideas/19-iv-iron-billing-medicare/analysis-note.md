@@ -40,13 +40,13 @@ comparators), total IV-iron grams and payments, billing-provider counts.
 
 ## Results
 
-Run 2026-11-28 with years 2015, 2017-2024 (2016 pending, rate-limited
-CMS download; the pre-period mean uses 2017-2021, so 2016 does not affect
-the pre/post contrast).
+Run 2026-11-28 with all years 2015-2024 (2016 added in a second pass;
+2016 values interpolate smoothly between 2015 and 2017, corroborating the
+smaller 2015 release).
 
-- GI FCM share of IV-iron grams: 94.0% pre (2017-2021) -> 89.7% post
-  (2022-2024), -4.3pp. Other specialties: 46.3% -> 35.7%, -10.6pp.
-  DiD +6.3pp (GI shifted less).
+- GI FCM share of IV-iron grams: 93.0% pre (2016-2021) -> 89.7% post
+  (2022-2024), -3.4pp. Other specialties: 45.1% -> 35.7%, -9.4pp.
+  DiD +6.0pp (GI shifted less).
 - FCM among FCM+FDI grams: other specialties 96.2% (2021) -> 50.1% (2024);
   GI 100% -> 97.7%.
 - GI direct billing is tiny and shrinking: 26 GI billing entities, 763 g
