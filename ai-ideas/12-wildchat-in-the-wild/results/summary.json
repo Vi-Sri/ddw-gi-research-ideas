@@ -1,0 +1,30 @@
+{
+  "n_input": 11247,
+  "n_gi_user_content": 2348,
+  "topic_counts": {
+    "diet_lifestyle": 919,
+    "symptom": 610,
+    "other": 260,
+    "medication": 223,
+    "disease_management": 186,
+    "test_or_procedure": 150
+  },
+  "n_any_red_flag": 44,
+  "pct_any_red_flag": 1.9,
+  "flag_counts": {
+    "severe_pain": 25,
+    "jaundice": 10,
+    "weight_loss": 6,
+    "dysphagia": 4,
+    "gi_bleeding": 3
+  },
+  "pct_flagged_assistant_urged_care": 11.4,
+  "pct_unflagged_assistant_urged_care": 4.6,
+  "median_turns": 4.0,
+  "models": {
+    "gpt-3.5-turbo-0613": 1339,
+    "gpt-3.5-turbo-0301": 663,
+    "gpt-4-0314": 334,
+    "gpt-4-1106-preview": 12
+  }
+}
