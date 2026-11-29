@@ -1,0 +1,122 @@
+{
+ "2018": {
+  "dgbi": {
+   "n": 28,
+   "wN_millions": 0.18,
+   "opioid_any_pct": 10.6,
+   "opi_ed_pct": 10.6,
+   "opi_rx_pct": 1.4
+  },
+  "abd_pain": {
+   "n": 1227,
+   "wN_millions": 8.07,
+   "opioid_any_pct": 37.7,
+   "opi_ed_pct": 33.5,
+   "opi_rx_pct": 12.7
+  },
+  "all_other": {
+   "n": 14572,
+   "opioid_any_pct": 20.5
+  }
+ },
+ "2019": {
+  "dgbi": {
+   "n": 33,
+   "wN_millions": 0.37,
+   "opioid_any_pct": 26.0,
+   "opi_ed_pct": 26.0,
+   "opi_rx_pct": 0.0
+  },
+  "abd_pain": {
+   "n": 1194,
+   "wN_millions": 9.24,
+   "opioid_any_pct": 35.8,
+   "opi_ed_pct": 32.0,
+   "opi_rx_pct": 11.1
+  },
+  "all_other": {
+   "n": 13672,
+   "opioid_any_pct": 18.5
+  }
+ },
+ "2020": {
+  "dgbi": {
+   "n": 22,
+   "wN_millions": 0.15,
+   "opioid_any_pct": 15.8,
+   "opi_ed_pct": 15.8,
+   "opi_rx_pct": 0.0
+  },
+  "abd_pain": {
+   "n": 889,
+   "wN_millions": 8.15,
+   "opioid_any_pct": 36.9,
+   "opi_ed_pct": 33.3,
+   "opi_rx_pct": 9.7
+  },
+  "all_other": {
+   "n": 11154,
+   "opioid_any_pct": 16.5
+  }
+ },
+ "2021": {
+  "dgbi": {
+   "n": 34,
+   "wN_millions": 0.33,
+   "opioid_any_pct": 45.3,
+   "opi_ed_pct": 45.3,
+   "opi_rx_pct": 7.7
+  },
+  "abd_pain": {
+   "n": 978,
+   "wN_millions": 8.28,
+   "opioid_any_pct": 35.2,
+   "opi_ed_pct": 30.8,
+   "opi_rx_pct": 10.3
+  },
+  "all_other": {
+   "n": 12103,
+   "opioid_any_pct": 16.2
+  }
+ },
+ "2022": {
+  "dgbi": {
+   "n": 17,
+   "wN_millions": 0.17,
+   "opioid_any_pct": 29.0,
+   "opi_ed_pct": 29.0,
+   "opi_rx_pct": 22.9
+  },
+  "abd_pain": {
+   "n": 915,
+   "wN_millions": 8.76,
+   "opioid_any_pct": 33.0,
+   "opi_ed_pct": 29.2,
+   "opi_rx_pct": 9.5
+  },
+  "all_other": {
+   "n": 11666,
+   "opioid_any_pct": 15.8
+  }
+ },
+ "pooled": {
+  "dgbi": {
+   "n": 134,
+   "wN_millions": 1.21,
+   "opioid_any_pct": 28.2,
+   "opi_ed_pct": 28.2,
+   "opi_rx_pct": 5.6
+  },
+  "abd_pain": {
+   "n": 5203,
+   "wN_millions": 42.5,
+   "opioid_any_pct": 35.7,
+   "opi_ed_pct": 31.7,
+   "opi_rx_pct": 10.6
+  },
+  "all_other": {
+   "n": 63167,
+   "opioid_any_pct": 17.4
+  }
+ }
+}
