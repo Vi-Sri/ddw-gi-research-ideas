@@ -1,7 +1,6 @@
 # ai-12: in the wild - real GI conversations with AI
 
 - Filter: GI terms in USER turns + first-person health language, roleplay and
-  duplicate prompts removed. Shards 0-8 of 14 processed (shard 9 parquet read
-  is pathologically slow; 10-13 pending - re-run filter_wildchat.py per shard).
-- Headline (n=2,348): diet 39%, symptoms 26%; red flags in 1.9%; assistant
-  urged care in 11.4% of red-flag conversations.
+  duplicate prompts removed. All 14 shards processed (shard 9 needed chunked reading - filter_wildchat_chunked.py).
+- Headline (n=4,652, full dataset): diet 36%, symptoms 29%; red flags in 2.1%;
+  assistant urged care in only 20.6% of red-flag conversations.

@@ -7,9 +7,9 @@ owner's Drive). Numbering follows the evaluation PDF:
 | # | Study | Data | Status |
 |---|-------|------|--------|
 | 04 | Insurance denial changes AI medical-necessity judgment | NY DFS external appeals (6,812) | **Aim 1 results committed**; LLM arm coded |
-| 02 | Alcohol use disorder treatment gap in liver disease | NHANES 2021-23 (ALQ/LUX/DEMO) | in progress |
-| 03 | How much of GI's literature is AI-written | PubMed abstracts + llm-excess-vocab | in progress |
-| 12 | In the wild: what people ask AI about their gut | WildChat GI subset (369 conv) | in progress |
+| 02 | Alcohol use and the recognition gap in liver disease | NHANES 2021-23 (ALQ/LUX/DEMO/MCQ) | **results committed** |
+| 03 | How much of GI's literature is AI-written | PubMed (22,752 abstracts) + llm-excess-vocab | **results committed** |
+| 12 | In the wild: what people ask AI about their gut | WildChat-1M full dataset (4,652 conv) | **results committed** |
 | 08 | The downstream bill for CADe | simulation from published params | planned |
 | 06 | Can AI hear an ileus | figshare bowel sounds | planned |
 | 01 | Sycophancy: AI talks patients out of colonoscopy | paired prompts | code planned |
