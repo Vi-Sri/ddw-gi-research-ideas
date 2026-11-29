@@ -1,0 +1,26 @@
+{
+ "n_cases": 2498773,
+ "n_hypernatremia": 591,
+ "lactulose": {
+  "ror": 3.15,
+  "lo": 0.2,
+  "hi": 50.53,
+  "a": 0,
+  "n_exposed": 669,
+  "n_exposed_hn": 0
+ },
+ "rifaximin": {
+  "ror": 0.96,
+  "lo": 0.06,
+  "hi": 15.37,
+  "a": 0,
+  "n_exposed": 2197,
+  "n_exposed_hn": 0
+ },
+ "lactulose_vs_rifaximin": {
+  "ror": 3.28,
+  "lo": 0.07,
+  "hi": 165.59,
+  "a": 0
+ }
+}
