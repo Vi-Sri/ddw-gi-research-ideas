@@ -62,10 +62,11 @@ First list (23 ideas) - analyses run on public data, with abstract/analysis note
 | 13 AI deskilling vs CADe | simulation | model | break-even deskilling 10.3% at 30% adoption vs published ~21%; P(net benefit)=47% |
 | 15 heat x cirrhosis mortality | WONDER x nClimDiv | null | no positive heat signal in any specification (state-month FE panel) |
 | 19 IV iron billing | CMS Part B 2015-24 | positive | post-FIRM FCM switch happened outside GI (DiD +6.0pp); GI bills <1% of IV iron |
+| 20 terlipressin uptake | Medicare Part D 2023-24 | measurement null | 0 prescriber rows - inpatient drug invisible in Part D; rifaximin comparator $774M/yr (GI 38%) |
 
 Second list (11 AI-in-GI ideas): ai-02, ai-03, ai-04, ai-06, ai-08, ai-12 done with real results (see ai-ideas/README.md); ai-05 and ai-09 blocked (no open dataset / gated); ai-01, ai-07, ai-10, ai-11 coded, waiting on an LLM API key.
 
-Needs claims/EHR/gated data (not runnable on public data alone): 04, 05, 10, 12, 14, 16, 17, 18, 20, 21, 22, 23.
+Needs claims/EHR/gated data (not runnable on public data alone): 04, 05, 10, 12, 14, 16, 17, 18, 21, 22, 23.
 
 ## Open source
 MIT license. Do not commit patient-level data. See CONTRIBUTING.md. Topic list courtesy of Harika; ratings are a screen, not a systematic review.
