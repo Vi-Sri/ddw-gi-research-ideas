@@ -1,0 +1,30 @@
+{
+ "n_cases": 2498773,
+ "n_variceal_pt": 625,
+ "all_ages": {
+  "oral_bisphosphonates": {
+   "ror": 1.11,
+   "lo": 0.28,
+   "hi": 4.44,
+   "a": 2,
+   "n_exposed": 7228,
+   "n_exposed_event": 2
+  },
+  "iv_bisphosphonates": {
+   "ror": 0.44,
+   "lo": 0.03,
+   "hi": 7.02,
+   "a": 0,
+   "n_exposed": 4548,
+   "n_exposed_event": 0
+  },
+  "denosumab": {
+   "ror": 0.21,
+   "lo": 0.01,
+   "hi": 3.41,
+   "a": 0,
+   "n_exposed": 9333,
+   "n_exposed_event": 0
+  }
+ }
+}
