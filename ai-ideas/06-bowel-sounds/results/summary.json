@@ -1,0 +1,57 @@
+{
+  "n_events": 2908,
+  "n_recordings": 7,
+  "class_counts": {
+    "SB": 2157,
+    "MB": 379,
+    "CRS": 311,
+    "HS": 61
+  },
+  "events_per_min_by_recording": {
+    "record_080524001_1": 17.0,
+    "record_080524002_2": 26.1,
+    "record_100524001_1": 27.6,
+    "record_100524001_2": 11.0,
+    "record_150524003_1": 31.1,
+    "record_300424001_1": 55.6,
+    "record_300424001_2": 58.2
+  },
+  "by_class": {
+    "CRS": {
+      "n": 311,
+      "dur_med": 0.64,
+      "dur_iqr_lo": 0.36,
+      "dur_iqr_hi": 1.002,
+      "centroid_med": 275.609,
+      "peak_med": 250.0,
+      "rms_med": 0.033
+    },
+    "HS": {
+      "n": 61,
+      "dur_med": 0.243,
+      "dur_iqr_lo": 0.158,
+      "dur_iqr_hi": 0.42,
+      "centroid_med": 310.605,
+      "peak_med": 250.0,
+      "rms_med": 0.065
+    },
+    "MB": {
+      "n": 379,
+      "dur_med": 1.167,
+      "dur_iqr_lo": 0.688,
+      "dur_iqr_hi": 1.729,
+      "centroid_med": 265.762,
+      "peak_med": 187.5,
+      "rms_med": 0.013
+    },
+    "SB": {
+      "n": 2157,
+      "dur_med": 0.044,
+      "dur_iqr_lo": 0.037,
+      "dur_iqr_hi": 0.058,
+      "centroid_med": 269.988,
+      "peak_med": 187.5,
+      "rms_med": 0.01
+    }
+  }
+}
