@@ -1,0 +1,88 @@
+{
+ "n_cases": 2498773,
+ "n_ic": 680,
+ "all_ages": {
+  "lisdexamfetamine": {
+   "ror": 0.86,
+   "lo": 0.12,
+   "hi": 6.12,
+   "a": 1,
+   "n_exposed": 4268,
+   "n_exposed_ic": 1
+  },
+  "methylphenidate": {
+   "ror": 0.37,
+   "lo": 0.02,
+   "hi": 5.87,
+   "a": 0,
+   "n_exposed": 4997,
+   "n_exposed_ic": 0
+  },
+  "amphetamine": {
+   "ror": 0.32,
+   "lo": 0.02,
+   "hi": 5.17,
+   "a": 0,
+   "n_exposed": 5670,
+   "n_exposed_ic": 0
+  },
+  "atomoxetine": {
+   "ror": 1.02,
+   "lo": 0.06,
+   "hi": 16.33,
+   "a": 0,
+   "n_exposed": 1798,
+   "n_exposed_ic": 0
+  },
+  "any_stimulant": {
+   "ror": 0.25,
+   "lo": 0.04,
+   "hi": 1.79,
+   "a": 1,
+   "n_exposed": 14549,
+   "n_exposed_ic": 1
+  }
+ },
+ "under_50": {
+  "lisdexamfetamine": {
+   "ror": 2.06,
+   "lo": 0.29,
+   "hi": 14.75,
+   "a": 1,
+   "n_exposed": 1645,
+   "n_exposed_ic": 1
+  },
+  "methylphenidate": {
+   "ror": 0.7,
+   "lo": 0.04,
+   "hi": 11.29,
+   "a": 0,
+   "n_exposed": 2385,
+   "n_exposed_ic": 0
+  },
+  "amphetamine": {
+   "ror": 0.6,
+   "lo": 0.04,
+   "hi": 9.64,
+   "a": 0,
+   "n_exposed": 2790,
+   "n_exposed_ic": 0
+  },
+  "atomoxetine": {
+   "ror": 1.52,
+   "lo": 0.09,
+   "hi": 24.41,
+   "a": 0,
+   "n_exposed": 1106,
+   "n_exposed_ic": 0
+  },
+  "any_stimulant": {
+   "ror": 0.51,
+   "lo": 0.07,
+   "hi": 3.64,
+   "a": 1,
+   "n_exposed": 6595,
+   "n_exposed_ic": 1
+  }
+ }
+}
