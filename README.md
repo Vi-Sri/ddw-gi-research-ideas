@@ -45,5 +45,27 @@ Code status: the FAERS script and ASGE rules have passing synthetic tests. SQL a
 ## AI-in-GI studies (second list)
 [`ai-ideas/`](ai-ideas/) holds analysis code, results, figures and draft abstracts for the 11 AI-in-GI ideas (27 Nov 2026 list), including the NY DFS external-appeals analysis (ai-04) with real results.
 
+## Real-data analysis status (28 Nov 2026)
+
+First list (23 ideas) - analyses run on public data, with abstract/analysis notes in each folder:
+
+| Idea | Dataset | Result | Headline |
+|---|---|---|---|
+| 01 lactulose x hypernatremia | FAERS 23Q4-25Q2 | underpowered null | 0 events; lactulose barely reported (669 suspect cases) - needs lab-level data |
+| 02 IBD after IL-17/IL-13 biologics | FAERS 23Q4-25Q2 | positive | secukinumab ROR 13.9; IL-17 vs guselkumab 11.9; dupilumab null |
+| 03 amitriptyline in older IBS | FAERS 23Q4-25Q2 | positive | fall/fracture ROR 5.44 age 65+; nortriptyline null |
+| 06 ADHD stimulants x ischemic colitis | FAERS 23Q4-25Q2 | null (underpowered) | 1 IC case in 14,549 stimulant cases; no signal |
+| 07 ED opioids x DGBI | NHAMCS ED 2018-22 | positive | 28.2% of DGBI pain-flare visits get opioids in ED vs 17.4% all visits |
+| 08 JAK x VTE in IBD | FAERS 23Q4-25Q2 | positive | tofacitinib ROR 9.06 in IBD-indication reports; upadacitinib 1.67 |
+| 09 bisphosphonates x varices | FAERS 23Q4-25Q2 | unanswerable | 2 events; variceal bleeding isn't an AE-report category |
+| 11 cefepime vs pip-tazo | FAERS 23Q4-25Q2 | positive | encephalopathy ROR 35.7; 5.3x head-to-head vs pip-tazo |
+| 13 AI deskilling vs CADe | simulation | model | break-even deskilling 10.3% at 30% adoption vs published ~21%; P(net benefit)=47% |
+| 15 heat x cirrhosis mortality | WONDER x nClimDiv | null | no positive heat signal in any specification (state-month FE panel) |
+| 19 IV iron billing | CMS Part B 2015-24 | positive | post-FIRM FCM switch happened outside GI (DiD +6.0pp); GI bills <1% of IV iron |
+
+Second list (11 AI-in-GI ideas): ai-02, ai-03, ai-04, ai-06, ai-08, ai-12 done with real results (see ai-ideas/README.md); ai-05 and ai-09 blocked (no open dataset / gated); ai-01, ai-07, ai-10, ai-11 coded, waiting on an LLM API key.
+
+Needs claims/EHR/gated data (not runnable on public data alone): 04, 05, 10, 12, 14, 16, 17, 18, 20, 21, 22, 23.
+
 ## Open source
 MIT license. Do not commit patient-level data. See CONTRIBUTING.md. Topic list courtesy of Harika; ratings are a screen, not a systematic review.
