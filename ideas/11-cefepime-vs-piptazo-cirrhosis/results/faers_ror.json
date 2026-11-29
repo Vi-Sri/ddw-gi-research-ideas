@@ -1,0 +1,52 @@
+{
+ "n_cases": 2498773,
+ "n_encephalopathy": 3642,
+ "encephalopathy_all": {
+  "cefepime": {
+   "ror": 35.73,
+   "lo": 27.57,
+   "hi": 46.31,
+   "a": 61,
+   "n_exposed": 1250,
+   "n_exposed_event": 61
+  },
+  "piperacillin_tazobactam": {
+   "ror": 6.71,
+   "lo": 4.89,
+   "hi": 9.22,
+   "a": 39,
+   "n_exposed": 4056,
+   "n_exposed_event": 39
+  },
+  "cefepime_vs_piptazo": {
+   "ror": 5.28,
+   "lo": 3.52,
+   "hi": 7.94,
+   "a": 61
+  }
+ },
+ "hepatic_encephalopathy": {
+  "cefepime": {
+   "ror": 1.02,
+   "lo": 0.06,
+   "hi": 16.3,
+   "a": 0,
+   "n_exposed": 1250,
+   "n_exposed_event": 0
+  },
+  "piperacillin_tazobactam": {
+   "ror": 1.89,
+   "lo": 0.61,
+   "hi": 5.87,
+   "a": 3,
+   "n_exposed": 4056,
+   "n_exposed_event": 3
+  },
+  "cefepime_vs_piptazo": {
+   "ror": 0.46,
+   "lo": 0.02,
+   "hi": 8.97,
+   "a": 0
+  }
+ }
+}
