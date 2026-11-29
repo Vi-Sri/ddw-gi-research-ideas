@@ -1,0 +1,89 @@
+{
+ "n_cases": 2498773,
+ "n_vte": 13049,
+ "n_ibd_indi": 81086,
+ "all_cases": {
+  "tofacitinib": {
+   "ror": 6.11,
+   "lo": 5.67,
+   "hi": 6.6,
+   "a": 725,
+   "n_exposed": 24420,
+   "n_exposed_vte": 725
+  },
+  "upadacitinib": {
+   "ror": 2.39,
+   "lo": 2.14,
+   "hi": 2.66,
+   "a": 331,
+   "n_exposed": 27143,
+   "n_exposed_vte": 331
+  },
+  "filgotinib": {
+   "ror": 1.6,
+   "lo": 0.22,
+   "hi": 11.46,
+   "a": 1,
+   "n_exposed": 120,
+   "n_exposed_vte": 1
+  },
+  "baricitinib": {
+   "ror": 4.71,
+   "lo": 3.57,
+   "hi": 6.23,
+   "a": 51,
+   "n_exposed": 2118,
+   "n_exposed_vte": 51
+  },
+  "any_jak": {
+   "ror": 4.23,
+   "lo": 3.97,
+   "hi": 4.5,
+   "a": 1086,
+   "n_exposed": 53313,
+   "n_exposed_vte": 1086
+  }
+ },
+ "ibd_indication": {
+  "tofacitinib": {
+   "ror": 9.06,
+   "lo": 7.65,
+   "hi": 10.72,
+   "a": 177,
+   "n_exposed": 2131,
+   "n_exposed_vte": 177
+  },
+  "upadacitinib": {
+   "ror": 1.67,
+   "lo": 1.38,
+   "hi": 2.03,
+   "a": 121,
+   "n_exposed": 6489,
+   "n_exposed_vte": 121
+  },
+  "filgotinib": {
+   "ror": 0.96,
+   "lo": 0.06,
+   "hi": 15.6,
+   "a": 0,
+   "n_exposed": 43,
+   "n_exposed_vte": 0
+  },
+  "baricitinib": {
+   "ror": 16.7,
+   "lo": 0.8,
+   "hi": 348.13,
+   "a": 0,
+   "n_exposed": 2,
+   "n_exposed_vte": 0
+  },
+  "any_jak": {
+   "ror": 3.64,
+   "lo": 3.16,
+   "hi": 4.19,
+   "a": 283,
+   "n_exposed": 8548,
+   "n_exposed_vte": 283
+  }
+ }
+}
