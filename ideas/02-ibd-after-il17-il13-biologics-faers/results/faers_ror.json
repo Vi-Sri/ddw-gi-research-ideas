@@ -1,0 +1,88 @@
+{
+  "quarters": [
+    "faers_ascii_2023q4",
+    "faers_ascii_2024q1",
+    "faers_ascii_2024q2",
+    "faers_ascii_2024q3",
+    "faers_ascii_2024q4",
+    "faers_ascii_2025q1",
+    "faers_ascii_2025q2"
+  ],
+  "cases": 2498773,
+  "ibd_events": 28159,
+  "pts": [
+    "COLITIS",
+    "COLITIS ULCERATIVE",
+    "CROHN'S DISEASE",
+    "INFLAMMATORY BOWEL DISEASE"
+  ],
+  "results": {
+    "secukinumab": {
+      "a": 164,
+      "exposed_n": 1208,
+      "ror_vs_all": 13.86,
+      "lo": 11.75,
+      "hi": 16.34
+    },
+    "ixekizumab": {
+      "a": 13,
+      "exposed_n": 273,
+      "ror_vs_all": 4.39,
+      "lo": 2.51,
+      "hi": 7.66
+    },
+    "brodalumab": {
+      "a": 5,
+      "exposed_n": 191,
+      "ror_vs_all": 2.36,
+      "lo": 0.97,
+      "hi": 5.73
+    },
+    "bimekizumab": {
+      "a": 55,
+      "exposed_n": 1852,
+      "ror_vs_all": 2.69,
+      "lo": 2.06,
+      "hi": 3.52
+    },
+    "dupilumab": {
+      "a": 12,
+      "exposed_n": 3653,
+      "ror_vs_all": 0.29,
+      "lo": 0.16,
+      "hi": 0.51
+    },
+    "tralokinumab": {
+      "a": 0,
+      "exposed_n": 15,
+      "ror_vs_all": 2.83,
+      "lo": 0.17,
+      "hi": 47.3
+    },
+    "guselkumab": {
+      "a": 3,
+      "exposed_n": 503,
+      "ror_vs_all": 0.53,
+      "lo": 0.17,
+      "hi": 1.64
+    },
+    "IL17_class_vs_guselkumab": {
+      "a": 230,
+      "exposed_n": 3459,
+      "comp_n": 503,
+      "comp_events": 3,
+      "ror": 11.87,
+      "lo": 3.79,
+      "hi": 37.23
+    },
+    "IL13_class_vs_guselkumab": {
+      "a": 12,
+      "exposed_n": 3666,
+      "comp_n": 503,
+      "comp_events": 3,
+      "ror": 0.55,
+      "lo": 0.15,
+      "hi": 1.95
+    }
+  }
+}
