@@ -10,8 +10,8 @@ owner's Drive). Numbering follows the evaluation PDF:
 | 02 | Alcohol use and the recognition gap in liver disease | NHANES 2021-23 (ALQ/LUX/DEMO/MCQ) | **results committed** |
 | 03 | How much of GI's literature is AI-written | PubMed (22,752 abstracts) + llm-excess-vocab | **results committed** |
 | 12 | In the wild: what people ask AI about their gut | WildChat-1M full dataset (4,652 conv) | **results committed** |
-| 08 | The downstream bill for CADe | simulation from published params | planned |
-| 06 | Can AI hear an ileus | figshare bowel sounds | planned |
+| 08 | The downstream bill for CADe | simulation from published params | **results committed** |
+| 06 | Can AI hear an ileus | figshare bowel sounds | **results committed** (feasibility) |
 | 01 | Sycophancy: AI talks patients out of colonoscopy | paired prompts | code planned |
 | 07 | Does AI talk about dying | paired prompts + WildChat palliative subset | code planned |
 | 10 | AI as Medicare prior-auth reviewer (WISeR) | simulated requests | code planned |

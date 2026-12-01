@@ -7,6 +7,9 @@ Prepared 27 Nov 2026 from the shortlist in "DDW topics.pdf" (23 ideas: 22 number
 | [novelty_report.md](novelty_report.md) | Novelty rating for each idea, what already exists, how to differentiate |
 | [datasets.md](datasets.md) | Dataset, access route, key variables and caveats per idea |
 | [strategies.md](strategies.md) | Study design, analysis plan and pitfalls per idea, plus a suggested order of work |
+| [RESULTS.md](RESULTS.md) | MASTER RESULTS: every analysis run so far - methods, effect sizes, CIs, p-values, confounders, sorted by strength |
+| [HANDOFF.md](HANDOFF.md) | Handoff for coding agents (Claude Code/Codex): repo map, pipelines, work queue, conventions |
+| [docs/dataset-links.md](docs/dataset-links.md) | Every dataset: canonical URL, working access route, Drive copies |
 
 PDF copies are in [`pdf/`](pdf/).
 
