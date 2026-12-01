@@ -18,7 +18,10 @@ Part D rifaximin 2024 prescriber extract (10,439 rows, CSV); WildChat-1M
 (14 parquet shards, 141 parts); LMSYS-Chat-1M (6 parquets, 60 parts);
 Kaggle bowel-sounds x2 (29 parts); NSDUH 2024 TSV + R bundles (4 parts);
 NOAA nClimDiv statewide temp file; WONDER D76 cirrhosis extract;
-MIMIC-IV v3.1 hosp + icu (mirror completing 1 Dec 2026). See its README.md.
+MIMIC-IV v3.1 hosp + icu, all 33 files mirrored 1 Dec 2026
+(mimic-iv-3.1/<relpath>, 24 MB parts where >24 MB - .partNN, .partNNN for
+labevents/chartevents - every file sha256-verified against the PhysioNet
+SHA256SUMS before upload; SHA256SUMS.txt included). See its README.md.
 
 ---
 
@@ -141,19 +144,19 @@ MIMIC-IV v3.1 hosp + icu (mirror completing 1 Dec 2026). See its README.md.
 ## Attempted, not pulled (access barriers)
 
 - TikTok/Meta researcher data: application required
-- MIMIC-IV (ideas 04, 12, 16, 17, 23): ACCESS CONFIRMED (Dec 1, 2026).
+- MIMIC-IV (ideas 04, 12, 16, 17, 23): MIRRORED 1 Dec 2026.
   The owner's PhysioNet account (srinivasvishal7,
   srinivas.venkatanarayanan@ucf.edu) is credentialed (May 13, 2025),
   CITI "Data or Specimens Only Research" training is active, and the
   DUA 1.5.0 is signed for both MIMIC-IV v3.1 (May 15, 2025) and
   MIMIC-IV-Note v2.2 (May 26, 2026). Protected files verified at
   https://physionet.org/files/mimiciv/3.1/.
-  Decision (owner, Dec 1, 2026): mirrored to Drive after all (owner's
-  explicit request, 1 Dec 2026) - full v3.1 hosp + icu tree as
-  mimic-iv-3.1/<relpath>.partNN (24 MB parts; small files unsplit;
-  SHA256SUMS included, every file sha256-verified before upload).
-  BigQuery also available (schemas mimiciv_v3_1_hosp and mimiciv_v3_1_icu;
-  BigQuery access granted to srinivasvishal7@gmail.com 1 Dec 2026).
+  Mirrored to Drive (owner's explicit request, 1 Dec 2026): full v3.1
+  hosp + icu tree as mimic-iv-3.1/<relpath> (24 MB parts where >24 MB;
+  small files unsplit; SHA256SUMS included, all 33 files sha256-verified
+  before upload; 446 objects). BigQuery also available (schemas
+  mimiciv_v3_1_hosp and mimiciv_v3_1_icu; BigQuery access granted to
+  srinivasvishal7@gmail.com 1 Dec 2026; guide: docs/data-access/mimic-bigquery.md).
   Login is in the vault as "PhysioNet (UCF)".
 - TriNetX, HCUP NIS/SID (https://hcup-us.ahrq.gov/, purchase), Premier/
   PINCAI, Vizient, NLST (https://cdas.cancer.gov/nlst/), T-MSIS
