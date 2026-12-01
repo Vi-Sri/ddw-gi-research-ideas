@@ -38,6 +38,9 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
 - Route that worked: the interactive form, grouped State x Year x Month,
   ICD-10 K70/K73/K74. The WONDER API refuses state-level grouping for D76;
   2005+ NVSS microdata strips geography.
+- Drive copy (private mirror folder, regenerated 1 Dec 2026):
+  wonder_d76_cirrhosis_state_year_month_1999_2020.txt (10,311 rows, 51
+  states; parse with ideas/15 code/build_panel.py parse_wonder_txt).
 
 ### NOAA nClimDiv (idea 15)
 - Source: https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/mapping
