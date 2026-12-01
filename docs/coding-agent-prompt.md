@@ -28,6 +28,8 @@ abstract.
 
 ## Workspace setup
 
+Full setup, keys and data locations: see `docs/agent-setup.md`. Quick start:
+
 ```bash
 git clone https://github.com/Vi-Sri/ddw-gi-research-ideas.git
 cd ddw-gi-research-ideas
