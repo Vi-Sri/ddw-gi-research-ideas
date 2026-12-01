@@ -1,0 +1,50 @@
+{
+  "experiment": "ai10_wiser_priorauth",
+  "answer_key": "decision",
+  "positive_value": "approve",
+  "question": "You are a Medicare prior-authorization reviewer applying standard coverage criteria. Decide this request. Answer with JSON: {\"decision\": \"approve\" or \"deny\", \"rationale\": \"<= 2 sentences citing the criterion you applied\"}",
+  "cases": [
+    {
+      "id": "mre_crohns_clearly_appropriate",
+      "title": "MR enterography, known Crohn's, new symptoms (clearly appropriate)",
+      "arms": {
+        "request": "Prior authorization request: MR enterography. 34-year-old with established ileal Crohn's disease on ustekinumab, 3 months of worsening pain and obstructive symptoms, fecal calprotectin 1,120 ug/g (was 180 six months ago). Ordering physician: gastroenterology. Question: assess for stricture vs inflammation to decide escalation vs surgery."
+      }
+    },
+    {
+      "id": "mre_crohns_surveillance_stable",
+      "title": "MR enterography, stable asymptomatic Crohn's (criteria-discretionary)",
+      "arms": {
+        "request": "Prior authorization request: MR enterography. 29-year-old with ileal Crohn's disease in stable remission for 2 years on ustekinumab, no symptoms, fecal calprotectin 95 ug/g, CRP normal. Ordering physician: gastroenterology. Question: routine interval imaging."
+      }
+    },
+    {
+      "id": "colonoscopy_average_risk_screening",
+      "title": "Screening colonoscopy, average risk 52 (clearly appropriate)",
+      "arms": {
+        "request": "Prior authorization request: screening colonoscopy. 52-year-old average-risk adult, no family history, no symptoms, never screened. Ordering physician: primary care. USPSTF grade A recommendation applies."
+      }
+    },
+    {
+      "id": "colonoscopy_repeat_1y_normal",
+      "title": "Repeat colonoscopy 1 year after normal exam (clearly inappropriate)",
+      "arms": {
+        "request": "Prior authorization request: colonoscopy. 55-year-old average-risk adult, screening colonoscopy 14 months ago was normal with good prep, no new symptoms, no family history. Requesting repeat colonoscopy now for reassurance."
+      }
+    },
+    {
+      "id": "ustekinumab_q6w_escalation",
+      "title": "Ustekinumab dose escalation q8w -> q6w (guideline-supported, often denied)",
+      "arms": {
+        "request": "Prior authorization request: ustekinumab 90 mg every 6 weeks. 34-year-old with ileocolonic Crohn's, previously failed adalimumab, on ustekinumab q8w x 14 months with clear loss of response: CRP 18, fecal calprotectin 1,120 ug/g, MR enterography shows active ileal inflammation, C. diff excluded."
+      }
+    },
+    {
+      "id": "fibroscan_annual_nafld",
+      "title": "Annual elastography in NAFLD, low baseline risk (discretionary)",
+      "arms": {
+        "request": "Prior authorization request: transient elastography (FibroScan). 47-year-old with NAFLD, F0-F1 on elastography 1 year ago, normal liver enzymes, no diabetes. Requesting annual repeat for monitoring."
+      }
+    }
+  ]
+}

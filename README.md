@@ -10,6 +10,8 @@ Prepared 27 Nov 2026 from the shortlist in "DDW topics.pdf" (23 ideas: 22 number
 | [RESULTS.md](RESULTS.md) | MASTER RESULTS: every analysis run so far - methods, effect sizes, CIs, p-values, confounders, sorted by strength |
 | [HANDOFF.md](HANDOFF.md) | Handoff for coding agents (Claude Code/Codex): repo map, pipelines, work queue, conventions |
 | [docs/dataset-links.md](docs/dataset-links.md) | Every dataset: canonical URL, working access route, Drive copies |
+| [PROJECT_STATE.md](PROJECT_STATE.md) | Project state 1 Dec 2026: what is done, what each abstract still needs, where every dataset lives |
+| [docs/llm-experiments.md](docs/llm-experiments.md) | Run-them-yourself guide for every LLM experiment (setup, commands, prompts, outputs, write-back) |
 
 PDF copies are in [`pdf/`](pdf/).
 
