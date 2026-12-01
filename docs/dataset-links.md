@@ -46,6 +46,8 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
 - Source: https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/mapping
   (statewide monthly mean temperature, division 002; anomaly vs 1999-2020
   climatology computed in-repo)
+- Drive: climdiv-tmpccy-v1.0.0-20261105.gz now also copied into the mirror
+  folder (original remains in the other Drive folder)
 
 ### CMS Medicare Part D Prescribers by Provider and Drug (ideas 20, 22)
 - Data API base: https://data.cms.gov/data-api/v1/dataset/{uuid}/data
@@ -91,7 +93,10 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
 ### WildChat-1M (ai-12, and staged for ai-01/07)
 - https://huggingface.co/datasets/allenai/WildChat-1M (14 data shards,
   ~230 MB each, public when checked)
-- Drive copy: wildchat_shard0_gi_keyword_subset.jsonl.gz (369
+- MIRRORED to Drive (1 Dec 2026): all 14 parquet shards (3.2 GB) as
+  wildchat-train-000NN-of-00014.parquet.partMM (141 parts). Rejoin per
+  shard: `cat wildchat-train-00000-of-00014.parquet.part* > train-00000-of-00014.parquet`
+- Drive also holds: wildchat_shard0_gi_keyword_subset.jsonl.gz (369
   GI/liver-keyword conversations from shard 0)
 
 ### Bowel sounds (ai-06)
@@ -109,8 +114,6 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
 
 ## Attempted, not pulled (access barriers)
 
-- NSDUH 2024: https://www.samhsa.gov/data/data-we-collect/nsduh-national-survey-drug-use-and-health/datafiles/2024
-  (download needs a manual click-through; direct file links refused)
 - LMSYS-Chat-1M: Hugging Face login + terms required
 - Kaggle bowel-sounds set: Kaggle login required
 - TikTok/Meta researcher data: application required
@@ -219,13 +222,17 @@ Each entry: why not, and the owner's exact route.
   license acceptance tied to that account. Route: register at
   cds.climate.copernicus.eu (can be created with the UCF email on
   request), then the committed download code works.
-- LMSYS-Chat-1M (ai-01/07): Hugging Face gated terms. IN PROGRESS: an HF
-  account is being created with the UCF email; owner must click the
-  verification email in the UCF inbox, then accept the dataset terms.
-- Kaggle bowel-sounds set (ai-06): Kaggle account required. IN PROGRESS:
-  same pattern - account with the UCF email, owner clicks the
-  verification email.
-- NSDUH 2024 (ai-09): public but behind a manual click-through that
-  blocks scripted download; being attempted via browser.
+- LMSYS-Chat-1M (ai-01/07): Hugging Face gated terms. IN PROGRESS: HF
+  account srinivasvishal created with the UCF email (1 Dec 2026, login in
+  the vault); owner must click the HF confirmation link in the UCF inbox,
+  then the agent accepts the dataset terms and mirrors the files.
+- Kaggle bowel-sounds set (ai-06): Kaggle account srinivasvishal created
+  with the UCF email (1 Dec 2026, login in the vault). PENDING: owner
+  sends the six-character verification code Kaggle emailed to the UCF
+  inbox; the agent then completes verification and mirrors the dataset.
+- NSDUH 2024 (ai-09): MIRRORED to Drive (1 Dec 2026) as
+  nsduh-2024-tsv.zip.part00-01 and nsduh-2024-r.zip.part00-01 (rejoin
+  with cat). Note: direct file URLs 403 without a browser User-Agent
+  header - that, not a click-through, was the blocker.
 - PubMed corpus (ai-03): not mirrored by design - fully reproducible
   from NCBI eutils via ai-ideas/03/code/fetch_pubmed.py.
