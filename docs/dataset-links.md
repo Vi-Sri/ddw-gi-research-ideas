@@ -111,11 +111,19 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
 - LMSYS-Chat-1M: Hugging Face login + terms required
 - Kaggle bowel-sounds set: Kaggle login required
 - TikTok/Meta researcher data: application required
-- MIMIC-IV (ideas 04, 12, 16, 17, 23): credentialed access. Steps:
-  1) register at https://physionet.org/ 2) complete the CITI "Data or
-  Specimens Only Research" training 3) sign the MIMIC-IV data use
-  agreement at https://physionet.org/content/mimiciv/ 4) download via the
-  physionet CLI or the BigQuery mirror. Allow 1-2 weeks for approval.
+- MIMIC-IV (ideas 04, 12, 16, 17, 23): ACCESS CONFIRMED (Dec 1, 2026).
+  The owner's PhysioNet account (srinivasvishal7,
+  srinivas.venkatanarayanan@ucf.edu) is credentialed (May 13, 2025),
+  CITI "Data or Specimens Only Research" training is active, and the
+  DUA 1.5.0 is signed for both MIMIC-IV v3.1 (May 15, 2025) and
+  MIMIC-IV-Note v2.2 (May 26, 2026). Protected files verified at
+  https://physionet.org/files/mimiciv/3.1/.
+  Decision (owner, Dec 1, 2026): NO Drive mirror - use the BigQuery
+  mirror instead (schemas mimiciv_v3_1_hosp and mimiciv_v3_1_icu;
+  request access via the MIMIC-IV page's BigQuery section).
+  ~10.6 GB compressed; a Drive copy would be ~450 x 24 MB parts.
+  Login is in the vault as "PhysioNet (UCF)" if a bulk wget is ever
+  wanted.
 - TriNetX, HCUP NIS/SID (https://hcup-us.ahrq.gov/, purchase), Premier/
   PINCAI, Vizient, NLST (https://cdas.cancer.gov/nlst/), T-MSIS
   (https://www.cms.gov/research-statistics-data-systems/cms-research-files,

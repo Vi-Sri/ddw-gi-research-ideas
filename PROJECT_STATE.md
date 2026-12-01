@@ -48,7 +48,7 @@ with the exact source named per idea.
 | ai-12 WildChat | Results + abstract drafted | Submittable as is |
 | ai-02 NHANES AUD | Results + abstract drafted | Submittable as is |
 | ai-01/07/10/11 | Experiments NOT run | Run per docs/llm-experiments.md sections 2-5, then write abstracts |
-| ideas 16/17 | Prompts + rules ready | Need MIMIC-IV credentialing first (1-2 weeks) - NOT for this deadline |
+| ideas 16/17 | Prompts + rules ready | MIMIC-IV access CONFIRMED Dec 1, 2026 (DUA signed, training active; use BigQuery mimiciv_v3_1_hosp/icu, no Drive mirror by owner decision). Still not for this deadline |
 
 ## Data availability (what is where right now)
 
@@ -80,10 +80,12 @@ docs/dataset-links.md; code in each idea's code/):
 - PubMed abstract corpus (ai-ideas/03/code/fetch_pubmed.py)
 
 Gated (cannot self-serve; steps documented in docs/dataset-links.md):
-- MIMIC-IV (PhysioNet credentialing), HCUP NIS/SID (purchase), TriNetX,
-  Premier/PINCAI, Vizient, NLST (NCI CDAS), T-MSIS (ResDAC), NSDUH
-  (manual download), LMSYS-Chat-1M (HF login), Kaggle bowel sounds
-  (Kaggle login), TikTok/Meta researcher data (application).
+- HCUP NIS/SID (purchase), TriNetX, Premier/PINCAI, Vizient, NLST
+  (NCI CDAS), T-MSIS (ResDAC), NSDUH (manual download),
+  LMSYS-Chat-1M (HF login), Kaggle bowel sounds (Kaggle login),
+  TikTok/Meta researcher data (application).
+- MIMIC-IV: NO LONGER GATED for us - owner access confirmed Dec 1, 2026
+  (see docs/dataset-links.md; BigQuery route, no Drive copy).
 
 ## Open risks to know before submitting
 
