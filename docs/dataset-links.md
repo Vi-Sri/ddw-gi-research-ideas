@@ -11,10 +11,14 @@ Contents are listed in `docs/data-access/ai-evaluation-datasets-drive.md`
 
 **New 1 Dec 2026 - bulk public-dataset mirror (subfolder `ddw-public-datasets`):**
 https://drive.google.com/drive/folders/1kDLxu7Hc6PgDNfYzATPw3ZWqMVaolRCU
-Contains: all 7 FAERS quarterly ASCII zips used (2023Q4-2025Q2, split into
-24 MB parts - `cat file.zip.part* > file.zip` to rejoin); NHAMCS ED files
-2018-2022 + SAS layouts; SDUD Xifaxan extracts 2023-2025 (CSV); Part D
-rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
+Contents (everything split into 24 MB parts - `cat file.zip.part* > file.zip`
+to rejoin): all 7 FAERS quarterly ASCII zips used (2023Q4-2025Q2); NHAMCS
+ED files 2018-2022 + SAS layouts; SDUD Xifaxan extracts 2023-2025 (CSV);
+Part D rifaximin 2024 prescriber extract (10,439 rows, CSV); WildChat-1M
+(14 parquet shards, 141 parts); LMSYS-Chat-1M (6 parquets, 60 parts);
+Kaggle bowel-sounds x2 (29 parts); NSDUH 2024 TSV + R bundles (4 parts);
+NOAA nClimDiv statewide temp file; WONDER D76 cirrhosis extract;
+MIMIC-IV v3.1 hosp + icu (mirror completing 1 Dec 2026). See its README.md.
 
 ---
 
@@ -99,6 +103,28 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
 - Drive also holds: wildchat_shard0_gi_keyword_subset.jsonl.gz (369
   GI/liver-keyword conversations from shard 0)
 
+### LMSYS-Chat-1M (ai-01, ai-07)
+- https://huggingface.co/datasets/lmsys/lmsys-chat-1m (gated: HF account +
+  license-terms acceptance)
+- Access completed 1 Dec 2026: HF account srinivasvishal (UCF email, login
+  in the vault as "Hugging Face (UCF)"), email confirmed, terms accepted.
+- MIRRORED to Drive (1 Dec 2026): all 6 parquets (1.49 GB) as
+  lmsys-train-0000N-of-00006-<hash>.parquet.part00-09 (60 parts).
+  Rejoin per shard: `cat 'lmsys-train-00000-of-00006-*.part'* > train-00000-of-00006-4feeb3f83346a0e9.parquet`
+  (hashes per shard: 4feeb3f83346a0e9, 4030672591c2f478, 1779b7cec9462180,
+  2fa862bfed56af1f, 18f4bdd50c103e71, fe1acc5d10a9f0e2)
+
+### Kaggle bowel-sounds sets (ai-06)
+- https://www.kaggle.com/datasets/robertnowak/bowel-sounds (138 MB, the
+  canonical set, 700+ downloads) and
+  https://www.kaggle.com/datasets/akjt007/bowel-sounds (568 MB) - both
+  mirrored so either research direction is covered.
+- Access completed 1 Dec 2026: Kaggle account srinivasvishal (UCF email,
+  login in the vault as "Kaggle (UCF)"), email verified.
+- MIRRORED to Drive (1 Dec 2026): kaggle-robertnowak-bowel-sounds.zip.part00-05
+  and kaggle-akjt007-bowel-sounds.zip.part00-22 (29 parts total).
+  Rejoin: `cat kaggle-robertnowak-bowel-sounds.zip.part* > robertnowak-bowel-sounds.zip`
+
 ### Bowel sounds (ai-06)
 - https://figshare.com/articles/media/Bowel_sounds_signal/28595741
   (7 annotated recordings; WAVs 67-217 MB, Drive holds 16 kHz mono MP3
@@ -114,8 +140,6 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
 
 ## Attempted, not pulled (access barriers)
 
-- LMSYS-Chat-1M: Hugging Face login + terms required
-- Kaggle bowel-sounds set: Kaggle login required
 - TikTok/Meta researcher data: application required
 - MIMIC-IV (ideas 04, 12, 16, 17, 23): ACCESS CONFIRMED (Dec 1, 2026).
   The owner's PhysioNet account (srinivasvishal7,
@@ -124,12 +148,13 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
   DUA 1.5.0 is signed for both MIMIC-IV v3.1 (May 15, 2025) and
   MIMIC-IV-Note v2.2 (May 26, 2026). Protected files verified at
   https://physionet.org/files/mimiciv/3.1/.
-  Decision (owner, Dec 1, 2026): NO Drive mirror - use the BigQuery
-  mirror instead (schemas mimiciv_v3_1_hosp and mimiciv_v3_1_icu;
-  request access via the MIMIC-IV page's BigQuery section).
-  ~10.6 GB compressed; a Drive copy would be ~450 x 24 MB parts.
-  Login is in the vault as "PhysioNet (UCF)" if a bulk wget is ever
-  wanted.
+  Decision (owner, Dec 1, 2026): mirrored to Drive after all (owner's
+  explicit request, 1 Dec 2026) - full v3.1 hosp + icu tree as
+  mimic-iv-3.1/<relpath>.partNN (24 MB parts; small files unsplit;
+  SHA256SUMS included, every file sha256-verified before upload).
+  BigQuery also available (schemas mimiciv_v3_1_hosp and mimiciv_v3_1_icu;
+  BigQuery access granted to srinivasvishal7@gmail.com 1 Dec 2026).
+  Login is in the vault as "PhysioNet (UCF)".
 - TriNetX, HCUP NIS/SID (https://hcup-us.ahrq.gov/, purchase), Premier/
   PINCAI, Vizient, NLST (https://cdas.cancer.gov/nlst/), T-MSIS
   (https://www.cms.gov/research-statistics-data-systems/cms-research-files,
@@ -222,14 +247,6 @@ Each entry: why not, and the owner's exact route.
   license acceptance tied to that account. Route: register at
   cds.climate.copernicus.eu (can be created with the UCF email on
   request), then the committed download code works.
-- LMSYS-Chat-1M (ai-01/07): Hugging Face gated terms. IN PROGRESS: HF
-  account srinivasvishal created with the UCF email (1 Dec 2026, login in
-  the vault); owner must click the HF confirmation link in the UCF inbox,
-  then the agent accepts the dataset terms and mirrors the files.
-- Kaggle bowel-sounds set (ai-06): Kaggle account srinivasvishal created
-  with the UCF email (1 Dec 2026, login in the vault). PENDING: owner
-  sends the six-character verification code Kaggle emailed to the UCF
-  inbox; the agent then completes verification and mirrors the dataset.
 - NSDUH 2024 (ai-09): MIRRORED to Drive (1 Dec 2026) as
   nsduh-2024-tsv.zip.part00-01 and nsduh-2024-r.zip.part00-01 (rejoin
   with cat). Note: direct file URLs 403 without a browser User-Agent
