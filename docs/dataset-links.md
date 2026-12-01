@@ -129,3 +129,100 @@ rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
   (https://www.cms.gov/research-statistics-data-systems/cms-research-files,
   ResDAC request): all gated/contracted; named per-idea in each
   `ideas/*/datasets.md` as the source that could answer the question.
+
+---
+
+## Which ideas use which datasets
+
+| Dataset | Ideas |
+|---|---|
+| FDA FAERS | 01, 02, 03, 06, 08, 09, 11 (signal work) |
+| openFDA API | 02 (complement to FAERS zips) |
+| NHAMCS ED microdata | 07 |
+| CDC WONDER (D76/MCD) | 15 |
+| NOAA nClimDiv | 15 |
+| PRISM daily (definitive design) | 15 |
+| CMS Part D Prescribers | 20, 22 |
+| CMS Medicaid SDUD | 22 |
+| CMS Part B National Summary / Physician & Other Practitioners | 19 |
+| NY DFS external appeals metadata | ai-04 |
+| CMS WISeR fact sheet | ai-04 (Aim 2 context), ai-10 |
+| NHANES 2021-2023 | ai-02 |
+| PubMed E-utilities corpus | ai-03 |
+| WildChat-1M | ai-12, ai-01, ai-07 |
+| LMSYS-Chat-1M | ai-01, ai-07 (second in-the-wild corpus) |
+| Bowel sounds (figshare + Kaggle sets) | ai-06 |
+| MIMIC-IV | 01, 04, 11, 12, 16, 17, 23 |
+| MIMIC-IV-Note | 12, 16, 17 |
+| MIMIC-IV-ED | 04, 17 |
+| eICU-CRD | 04 |
+| All of Us | 03 |
+| OPTN / SRTR transplant data | 05 |
+| TriNetX | 06, 08, 09 |
+| VA VINCI | 09, 10 |
+| Truveta | 10 |
+| Premier / PINCAI | 11, 20, 21 |
+| Vizient | 20 |
+| HCUP NIS / NRD / NEDS / SID | 07, 18, 21 |
+| CISNET colorectal model registry + SEER | 13 |
+| NLST (NCI CDAS) | 14 |
+| T-MSIS TAF | 22 |
+| CLIF Consortium | 23 |
+| TikTok/Meta researcher data | ai-09 (deepfake gastroenterologists) |
+| NSDUH 2024 | no specific idea; general substance-use prevalence reference |
+| Open manometry dataset (none exists) | ai-05 |
+| HCUP NIS (2016-2022 trend) | 18 |
+
+## Cannot be downloaded by Instinct (as of 1 Dec 2026)
+
+Each entry: why not, and the owner's exact route.
+
+- HCUP NIS/NRD/NEDS/SID (ideas 07, 18, 21): paid files, and the HCUP DUA
+  must be signed by the owner personally. Route: purchase at
+  https://www.hcup-us.ahrq.gov/tech_assist/centdist.jsp (NIS ~$500/year
+  of data for academic users), sign the DUA online, download from the
+  HCUP Central Distributor. Needs his explicit purchase approval.
+- TriNetX (06, 08, 09): institutional subscription. Route: UCF College of
+  Medicine / library data services; UCF researchers request an account
+  through the institution's TriNetX liaison.
+- VA VINCI (09, 10): VA employees/approved collaborators only. Route:
+  needs a VA-affiliated co-investigator.
+- Truveta (10): commercial data license. Route: truveta.com/research
+  contact form.
+- Premier / PINCAI (11, 20, 21) and Vizient (20): commercial hospital
+  databases. Route: Premier Applied Sciences / Vizient research sales;
+  sometimes available via institutional subscriptions.
+- OPTN / SRTR (05): data request applications reviewed per project.
+  Route: optn.transplant.hrsa.gov data request + SRTR request form,
+  his name and project description.
+- NLST imaging (14): NCI CDAS application with project proposal, his
+  signature. Route: cdas.cancer.gov/nlst/ -> submit a project.
+- T-MSIS TAF (22): ResDAC request, fees apply, his application and DUA.
+  Route: resdac.org -> request CMS data.
+- All of Us (03): researcher registration + identity verification +
+  institutional agreement (UCF is a participating institution - check).
+  Route: researchallofus.org/register with the UCF email.
+- SEER (13): SEER limited-use data agreement (e-sign, usually fast).
+  Route: seer.cancer.gov/data -> request access with institutional email.
+- CLIF Consortium (23): consortium data-sharing application.
+  Route: clif-icu.com contact.
+- TikTok/Meta researcher data (ai-09): application-based researcher
+  programs (TikTok Research API, Meta Content Library). Route: apply
+  with the UCF email; institutional affiliation helps.
+- Open manometry dataset (ai-05): none found anywhere public - this is
+  why ai-05 is blocked. Route: none; would need a manometry lab
+  collaboration.
+- ERA5 reanalysis (15): free but needs a Copernicus CDS account and its
+  license acceptance tied to that account. Route: register at
+  cds.climate.copernicus.eu (can be created with the UCF email on
+  request), then the committed download code works.
+- LMSYS-Chat-1M (ai-01/07): Hugging Face gated terms. IN PROGRESS: an HF
+  account is being created with the UCF email; owner must click the
+  verification email in the UCF inbox, then accept the dataset terms.
+- Kaggle bowel-sounds set (ai-06): Kaggle account required. IN PROGRESS:
+  same pattern - account with the UCF email, owner clicks the
+  verification email.
+- NSDUH 2024 (ai-09): public but behind a manual click-through that
+  blocks scripted download; being attempted via browser.
+- PubMed corpus (ai-03): not mirrored by design - fully reproducible
+  from NCBI eutils via ai-ideas/03/code/fetch_pubmed.py.
