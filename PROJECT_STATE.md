@@ -61,6 +61,10 @@ Already in the owner's Drive (private folder above):
 - WISeR provider fact sheet PDF
 - nClimDiv gzipped county temperature (separate folder, linked in
   ideas/15 datasets.md and docs/dataset-links.md)
+- NEW (subfolder ddw-public-datasets): all 7 FAERS zips (split parts,
+  rejoin with cat), NHAMCS 2018-2022 + layouts, SDUD Xifaxan 2023-25 CSVs,
+  Part D rifaximin 2024 prescriber CSV:
+  https://drive.google.com/drive/folders/1kDLxu7Hc6PgDNfYzATPw3ZWqMVaolRCU
 
 In the repo itself: all results JSONs, aggregated extracts, code, figures.
 NOT in the repo (by policy): patient-level data, raw DFS CSV.

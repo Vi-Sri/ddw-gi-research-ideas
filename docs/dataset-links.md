@@ -9,6 +9,13 @@ https://drive.google.com/drive/folders/1ucKFdCoLnZRgRKah0qT6NLD6LAEMzVZJ
 Contents are listed in `docs/data-access/ai-evaluation-datasets-drive.md`
 (25 MB per-file upload cap, so large sources there are subsets or splits).
 
+**New 1 Dec 2026 - bulk public-dataset mirror (subfolder `ddw-public-datasets`):**
+https://drive.google.com/drive/folders/1kDLxu7Hc6PgDNfYzATPw3ZWqMVaolRCU
+Contains: all 7 FAERS quarterly ASCII zips used (2023Q4-2025Q2, split into
+24 MB parts - `cat file.zip.part* > file.zip` to rejoin); NHAMCS ED files
+2018-2022 + SAS layouts; SDUD Xifaxan extracts 2023-2025 (CSV); Part D
+rifaximin 2024 prescriber extract (10,439 rows, CSV). See its README.md.
+
 ---
 
 ## Used in completed analyses
@@ -104,6 +111,13 @@ Contents are listed in `docs/data-access/ai-evaluation-datasets-drive.md`
 - LMSYS-Chat-1M: Hugging Face login + terms required
 - Kaggle bowel-sounds set: Kaggle login required
 - TikTok/Meta researcher data: application required
-- TriNetX, HCUP NIS/SID, Premier/PINCAI, Vizient, MIMIC-IV, NLST, T-MSIS
-  (CMS ResDAC): all gated/contracted; named per-idea in each
+- MIMIC-IV (ideas 04, 12, 16, 17, 23): credentialed access. Steps:
+  1) register at https://physionet.org/ 2) complete the CITI "Data or
+  Specimens Only Research" training 3) sign the MIMIC-IV data use
+  agreement at https://physionet.org/content/mimiciv/ 4) download via the
+  physionet CLI or the BigQuery mirror. Allow 1-2 weeks for approval.
+- TriNetX, HCUP NIS/SID (https://hcup-us.ahrq.gov/, purchase), Premier/
+  PINCAI, Vizient, NLST (https://cdas.cancer.gov/nlst/), T-MSIS
+  (https://www.cms.gov/research-statistics-data-systems/cms-research-files,
+  ResDAC request): all gated/contracted; named per-idea in each
   `ideas/*/datasets.md` as the source that could answer the question.
