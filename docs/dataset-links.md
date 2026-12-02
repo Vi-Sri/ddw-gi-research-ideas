@@ -158,6 +158,15 @@ SHA256SUMS before upload; SHA256SUMS.txt included). See its README.md.
   mimiciv_v3_1_hosp and mimiciv_v3_1_icu; BigQuery access granted to
   srinivasvishal7@gmail.com 1 Dec 2026; guide: docs/data-access/mimic-bigquery.md).
   Login is in the vault as "PhysioNet (UCF)".
+- MIMIC-IV-Note v2.2 (idea 10, clinical-text LLM ideas): MIRRORED 1 Dec
+  2026. All 5 files (discharge, radiology + detail files, LICENSE) as
+  mimic-iv-note-2.2/<relpath> (24 MB parts where >24 MB; 83 objects,
+  all sha256-verified before upload, SHA256SUMS included). Same DUA
+  (signed May 26, 2026) and PhysioNet account.
+- MIMIC-IV-ED v2.2 (idea 04, 17): NOT mirrored yet - the owner's DUA
+  does not cover ED. He signs it at
+  https://physionet.org/content/mimic-iv-ed/2.2/ (quick for an
+  already-credentialed account), then it mirrors the same way.
 - TriNetX, HCUP NIS/SID (https://hcup-us.ahrq.gov/, purchase), Premier/
   PINCAI, Vizient, NLST (https://cdas.cancer.gov/nlst/), T-MSIS
   (https://www.cms.gov/research-statistics-data-systems/cms-research-files,
